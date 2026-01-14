@@ -6,17 +6,16 @@ let Contactos = () => {
 
     let h2 = document.createElement("h2");
     h2.textContent = "Contactos";
+    sectionContactos.appendChild(h2);
 
     let list = document.createElement("div");
     list.className = "contactos-list";
 
-    list.appendChild(ItemContacto("user.svg", "Angel de la Cruz", "37022093"));
-    list.appendChild(ItemContacto("user.svg", "Angel de la Cruz", "37022093"));
-    list.appendChild(ItemContacto("user.svg", "Angel de la Cruz", "37022093"));
-    list.appendChild(ItemContacto("user.svg", "Angel de la Cruz", "37022093"));
+    ContactList.forEach((contact) => {
+        sectionContactos.appendChild(ItemContacto("user.svg",
+            contact.nombre, contact.telefono))
+    });
 
-    sectionContactos.appendChild(h2);
-    sectionContactos.appendChild(list);
 
     return sectionContactos;
 };
