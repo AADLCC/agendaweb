@@ -1,0 +1,75 @@
+
+.ficha-actividad {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    margin-bottom: 15px;
+    background-color: #ffffff;
+    border-radius: 4px;
+    border: 1px solid #e0e0e0;
+    transition: all 0.3s ease;
+    border-left: 6px solid #ddd; 
+}
+
+.es-importante:not(.estado-finalizado) {
+    border-left: 8px solid #1a1a1a !important; 
+    background-color: #fff;
+}
+
+.es-importante .etiqueta-prioridad {
+    background-color: #1a1a1a !important;
+    color: white !important;
+}
+
+.estado-finalizado {
+    opacity: 0.5;
+    background-color: #f9f9f9 !important;
+    border-left: 6px solid #ccc !important; 
+}
+
+.estado-finalizado h3, 
+.estado-finalizado p {
+    text-decoration: line-through; 
+    color: #888;
+}
+
+.etiqueta-prioridad {
+    display: inline-block;
+    font-size: 0.7rem;
+    font-weight: 800;
+    padding: 3px 8px;
+    border-radius: 3px;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+    background-color: #eee; 
+    color: #666;
+}
+
+.cuerpo-info {
+    flex: 1;
+}
+
+.cuerpo-info h3 {
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+.panel-control {
+    display: flex;
+    gap: 10px;
+}
+
+.panel-control button {
+    padding: 8px 15px;
+    border: 1px solid #ddd;
+    background: white;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 0.8rem;
+}
+
+.accion-borrar:hover {
+    background: #1a1a1a;
+    color: white;
+}

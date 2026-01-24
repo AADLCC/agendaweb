@@ -1,0 +1,61 @@
+
+.formulario-registro-contacto {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 2px; 
+    border-top: 4px solid #1a1a1a; 
+    max-width: 450px;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05);
+}
+
+.formulario-registro-contacto h3 {
+    font-size: 1.2rem;
+    color: #1a1a1a;
+    margin-bottom: 25px;
+    text-align: center;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+.campo-contacto {
+    width: 100%;
+    padding: 12px 0; 
+    margin-bottom: 25px;
+    border: none;
+    border-bottom: 1px solid #ccc; 
+    background: transparent;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.campo-contacto:focus {
+    border-bottom: 2px solid #1a1a1a; 
+}
+
+.btn-guardar-contacto {
+    background-color: #1a1a1a;
+    color: #fff;
+    padding: 15px;
+    border: none;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+    transition: background 0.4s;
+    margin-top: 10px;
+}
+
+.btn-guardar-contacto:hover {
+    background-color: #555;
+}
+
+@media (max-width: 500px) {
+    .formulario-registro-contacto {
+        margin: 20px;
+        padding: 25px;
+    }
+}

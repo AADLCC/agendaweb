@@ -1,0 +1,35 @@
+
+.tarjeta-tarea {
+    border-left: 5px solid #555; 
+    background: #f9f9f9;
+    margin: 10px 0;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 4px;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+}
+
+.tarjeta-tarea h4 {
+    margin: 0;
+    color: #333;
+    text-transform: uppercase; 
+}
+
+.tarea-finalizada {
+    opacity: 0.6;
+    text-decoration: line-through;
+}
+
+.btn-modificar, .btn-borrar {
+    padding: 5px 10px;
+    cursor: pointer;
+    border: 1px solid #ccc;
+    background: white;
+}
+
+.btn-borrar:hover {
+    background: #000;
+    color: #fff;
+}

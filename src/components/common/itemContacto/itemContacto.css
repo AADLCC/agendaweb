@@ -1,0 +1,54 @@
+
+.fila-contacto {
+    display: flex;
+    align-items: center;
+    padding: 15px 20px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #f0f0f0;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+.fila-contacto:hover {
+    background-color: #fcfcfc;
+    padding-left: 25px; 
+    border-left: 3px solid #1a1a1a;
+}
+
+.fila-contacto strong {
+    font-size: 1rem;
+    color: #1a1a1a;
+    font-weight: 600;
+    flex: 1; 
+}
+
+.fila-contacto span {
+    font-size: 0.9rem;
+    color: #777;
+    margin-right: 20px;
+    font-family: 'Courier New', Courier, monospace; 
+}
+
+.mini-icono {
+    width: 24px;
+    height: 24px;
+    opacity: 0.6;
+    transition: opacity 0.3s ease;
+}
+
+.fila-contacto:hover .mini-icono {
+    opacity: 1;
+}
+
+@media (max-width: 600px) {
+    .fila-contacto {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+
+    .fila-contacto span {
+        width: 100%; 
+        margin-top: 5px;
+    }
+}
